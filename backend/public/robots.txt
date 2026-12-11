@@ -1,0 +1,5 @@
+# Admin + API only — the public site is the Next.js app.
+# Media stays crawlable so share previews and Google Images work.
+User-agent: *
+Allow: /storage/
+Disallow: /
